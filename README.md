@@ -57,6 +57,8 @@ In the previous lab, **Static NAT** mapped one private host to one permanent pub
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
    ┌────────────── Private AREA ──────────────┐        ┌─────── ISP ───────┐
    │                                          │        │                   │
@@ -405,6 +407,26 @@ In this lab the pool-level counter stayed at `misses 0`, so the pool never ran o
 - [ ] Dynamic NAT: what happens when the pool is exhausted
 - [ ] PAT / NAT overload (many hosts, one public address)
 - [ ] Static NAT for a server with inbound access
+
+---
+
+## 📸 Screenshots
+
+**NAT router ping**
+
+![NAT router ping](images/01-nat-router-ping.png)
+
+**NAT router configuration**
+
+![NAT router configuration](images/02-nat-router-configuration.png)
+
+**NAT router NAT translations**
+
+![NAT router NAT translations](images/03-nat-router-nat-translations.png)
+
+**NAT router NAT statistics**
+
+![NAT router NAT statistics](images/04-nat-router-nat-statistics.png)
 
 ---
 
